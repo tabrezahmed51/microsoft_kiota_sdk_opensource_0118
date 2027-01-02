@@ -453,3 +453,20 @@ idempotency-results/
 vscode/npm-package/dist/*
 vscode/npm-package/coverage/*
 vscode/npm-package/.kiotabin/*
+
+# --- secrets (managed by repo-guardian) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+id_rsa
+id_ed25519
+.secrets
+secrets.json
+credentials.json
+# --- local/tooling noise ---
+.vscode/
+*.py[cod]
